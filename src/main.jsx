@@ -1,10 +1,16 @@
-import './style.css'
-import javascriptLogo from './javascript.svg'
-import viteLogo from '/vite.svg'
-import { setupCounter } from './counter.js'
 
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import App from './App.jsx'
+import './style.css'
+ReactDOM.createRoot(document.querySelector('#app')).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+)
 document.querySelector('#app').innerHTML = `
   <div>
+    <ProfileCard name = "Nalini" major = "CS" hobby = "Swimming"/>
     <a href="https://vite.dev" target="_blank">
       <img src="${viteLogo}" class="logo" alt="Vite logo" />
     </a>
@@ -19,6 +25,7 @@ document.querySelector('#app').innerHTML = `
       Click on the Vite logo to learn more
     </p>
   </div>
+  
 `
 
 setupCounter(document.querySelector('#counter'))
